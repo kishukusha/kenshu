@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>寄宿舎の日課時間</title>
+
+  <style>
+    /* 視覚的には非表示、VoiceOverでは読み上げ対象 */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>１　日課時間</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th scope="col">項目</th>
+      <th scope="col">時間</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <th scope="row">起床</th>
+      <td>６：４５</td>
+    </tr>
+
+    <tr>
+      <th scope="row">配膳</th>
+      <td>７：００～７：１０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">朝食</th>
+      <td>７：１０～７：４０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">下膳・清掃</th>
+      <td>７：４０～７：５０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">登校</th>
+      <td>８：３５</td>
+    </tr>
+
+    <!-- 画面には表示されないがVoiceOverで読み上げる -->
+    <tr>
+      <td colspan="2">
+        <span class="sr-only">
+          次の場所は生活実習室です。
+        </span>
+      </td>
+    </tr>
+
+    <tr>
+      <th scope="row">配膳</th>
+      <td>１７：００～１７：１０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">夕食</th>
+      <td>１７：１０～１７：４０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">下膳・清掃</th>
+      <td>１７：４０～１７：５０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">入浴・学習時間・自由時間</th>
+      <td>１８：００～２１：３０</td>
+    </tr>
+
+    <tr>
+      <th scope="row">飲食</th>
+      <td>１９：３０～２１：００</td>
+    </tr>
+
+    <tr>
+      <th scope="row">消灯</th>
+      <td>２２：００（中高）２１：００（小）</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
